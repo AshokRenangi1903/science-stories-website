@@ -9,6 +9,7 @@ import Quality from "./sections/Quality";
 import Team from "./sections/Team";
 import GetApp from "./sections/GetApp";
 import useScrollReveal from "./hooks/useScrollReveal";
+import VideoSection from "./sections/VideoSection";
 
 export default function App() {
   useScrollReveal();
@@ -21,6 +22,7 @@ export default function App() {
         <About />
         <Eras />
         <Features />
+        <VideoSection />
         <Audience />
         <Quality />
         <Team />

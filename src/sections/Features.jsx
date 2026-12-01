@@ -45,6 +45,10 @@ export default function Features() {
                 <i />
                 Two new Science Stories every month
               </span>
+              <span>
+                <i />
+                Ad-Free forever
+              </span>
             </div>
           </div>
           <div className="showcase-phones reveal">

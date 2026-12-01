@@ -862,6 +862,33 @@ em {
   transform: rotate(7deg) translate(-15px, -3px);
   z-index: 3;
 }
+/* Video CSS */
+#video {
+  padding-top: 40px;
+}
+
+#video .video-container {
+  margin-top: 0;
+}
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #000;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+}
+
+.video-container iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
 
 /* Audience */
 .audience-section {
@@ -1050,8 +1077,8 @@ em {
 }
 
 .people-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 250px));
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 22px;
 }
@@ -1060,8 +1087,12 @@ em {
   grid-template-columns: repeat(2, minmax(220px, 280px));
   justify-content: center;
 }
+.people-founders .person-card {
+  width: 280px;
+}
 
 .person-card {
+  width: 250px;
   min-height: 215px;
   padding: 22px 17px;
   text-align: center;
@@ -1069,6 +1100,7 @@ em {
   border: 1px solid #ffffff21;
   border-radius: 13px;
 }
+
 .person-bio {
   line-height: 1.7;
   text-align: center;
