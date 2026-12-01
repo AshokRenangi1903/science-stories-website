@@ -11,7 +11,7 @@ export default function VideoSection() {
               See the <em>experience</em> for yourself
             </>
           }
-          text="Take a closer look at how Science Stories brings scientific discoveries and inspiring journeys to life."
+          text="Take a closer look at the Science Stories™ app, explore its features and discover how you can navigate scientific eras, browse subjects, follow discovery roadmaps and personalise your learning experience."
         />
 
         <div className="video-container">
