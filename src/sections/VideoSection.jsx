@@ -16,8 +16,9 @@ export default function VideoSection() {
 
         <div className="video-container">
           <iframe
-            src="https://www.youtube.com/embed/bBdEPbgliEU"
-            title="Discover Science Stories"
+            src="https://www.youtube.com/embed/phlPbM3eg60"
+            title="Science Stories App Experience"
+            frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerPolicy="strict-origin-when-cross-origin"
             allowFullScreen
